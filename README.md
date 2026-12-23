@@ -91,4 +91,4 @@ AI & Data Engineer focused on building intelligent applications, developing data
   <a href="mailto:shrutikayogeshpatil@gmail.com"><img src="https://img.shields.io/badge/Say_hi-0284C7?style=for-the-badge" alt="Email me" /></a>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:38BDF8,50:1D4ED8,100:0A1F44&height=90&section=footer&text=finding%20the%20signal%20in%20the%20noise&fontSize=28&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Finding the signal in the noise" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:38BDF8,50:1D4ED8,100:0A1F44&height=90&section=footer&text=finding%20the%20signal%20in%20the%20noise&fontSize=28&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Your next data problem? I’d love to solve it" /></p>

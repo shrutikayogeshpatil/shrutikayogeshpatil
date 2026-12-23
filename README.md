@@ -68,6 +68,23 @@ AI & Data Engineer focused on building intelligent applications, developing data
 **Apps and tools**<br />
 ![FastAPI](https://img.shields.io/badge/FastAPI-075985?style=for-the-badge) ![Streamlit](https://img.shields.io/badge/Streamlit-075985?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-075985?style=for-the-badge) ![VS Code](https://img.shields.io/badge/VS_Code-075985?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-075985?style=for-the-badge) ![GitHub](https://img.shields.io/badge/GitHub-075985?style=for-the-badge) ![Meta Business Suite](https://img.shields.io/badge/Meta_Business_Suite-075985?style=for-the-badge)
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=shrutikayogeshpatil&show_icons=true&hide_border=true&bg_color=0A1F44&title_color=38BDF8&icon_color=38BDF8&text_color=E0F2FE" alt="GitHub statistics" />
+  <img height="175" src="https://streak-stats.demolab.com?user=shrutikayogeshpatil&hide_border=true&background=0A1F44&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E0F2FE&dates=BAE6FD" alt="GitHub contribution streak" />
+</p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shrutikayogeshpatil&layout=compact&hide_border=true&bg_color=0A1F44&title_color=38BDF8&text_color=E0F2FE" alt="Most used languages" />
+</p>
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shrutikayogeshpatil"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:shrutikayogeshpatil@gmail.com"><img src="https://img.shields.io/badge/Gmail-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me on Gmail" /></a>
+</p>
+
 <p align="center"><b>Working on something cool? I’d love to hear about it.</b></p>
 
 <p align="center">

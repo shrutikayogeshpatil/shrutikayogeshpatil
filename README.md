@@ -52,14 +52,32 @@ I’m looking for internship opportunities where I can apply my skills to real-w
   </tr>
 </table>
 
-## 🧰 stack
+## 🧰 tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,mysql,git,github,vscode&perline=14&theme=dark" alt="Python, MySQL, Git, GitHub, VS Code" />
-</p>
-<p align="center">
-  <code>SQL</code> <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code> <code>Seaborn</code> <code>Power BI</code> <code>Excel</code> <code>Jupyter</code> <code>RAG</code> <code>NLP</code>
-</p>
+**Languages and databases**<br />
+![Python](https://img.shields.io/badge/Python-A21517?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-A21517?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-A21517?style=for-the-badge)
+
+**Data preparation**<br />
+![Pandas](https://img.shields.io/badge/Pandas-A21517?style=for-the-badge) ![NumPy](https://img.shields.io/badge/NumPy-A21517?style=for-the-badge) ![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-A21517?style=for-the-badge) ![Data Preprocessing](https://img.shields.io/badge/Data_Preprocessing-A21517?style=for-the-badge) ![Data Processing](https://img.shields.io/badge/Data_Processing-A21517?style=for-the-badge) ![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-A21517?style=for-the-badge)
+
+**Analytics and BI**<br />
+![Power BI](https://img.shields.io/badge/Power_BI-A21517?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-A21517?style=for-the-badge) ![Matplotlib](https://img.shields.io/badge/Matplotlib-A21517?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-A21517?style=for-the-badge) ![Dashboards](https://img.shields.io/badge/Dashboard_Development-A21517?style=for-the-badge) ![Data Visualization](https://img.shields.io/badge/Data_Visualization-A21517?style=for-the-badge)
+
+**Analytical concepts**<br />
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-A21517?style=for-the-badge) ![Descriptive Statistics](https://img.shields.io/badge/Descriptive_Statistics-A21517?style=for-the-badge) ![Statistical Analysis](https://img.shields.io/badge/Statistical_Analysis-A21517?style=for-the-badge) ![Trend Analysis](https://img.shields.io/badge/Trend_Analysis-A21517?style=for-the-badge) ![KPI Reporting](https://img.shields.io/badge/KPI_Reporting-A21517?style=for-the-badge) ![Data Interpretation](https://img.shields.io/badge/Data_Interpretation-A21517?style=for-the-badge) ![Data Driven Decisions](https://img.shields.io/badge/Data_Driven_Decisions-A21517?style=for-the-badge)
+
+**Business analytics**<br />
+![Business Performance Analysis](https://img.shields.io/badge/Business_Performance_Analysis-A21517?style=for-the-badge) ![Marketing Analytics](https://img.shields.io/badge/Marketing_Analytics-A21517?style=for-the-badge) ![Campaign Analysis](https://img.shields.io/badge/Campaign_Analysis-A21517?style=for-the-badge)
+
+**AI**<br />
+![Generative AI](https://img.shields.io/badge/Generative_AI-A21517?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-A21517?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-A21517?style=for-the-badge) ![NLP](https://img.shields.io/badge/NLP-A21517?style=for-the-badge) ![Semantic Retrieval](https://img.shields.io/badge/Semantic_Retrieval-A21517?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-A21517?style=for-the-badge) ![OPEA](https://img.shields.io/badge/OPEA-A21517?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-A21517?style=for-the-badge)
+
+**Developer and business tools**<br />
+![Jupyter](https://img.shields.io/badge/Jupyter-A21517?style=for-the-badge) ![VS Code](https://img.shields.io/badge/VS_Code-A21517?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-A21517?style=for-the-badge) ![GitHub](https://img.shields.io/badge/GitHub-A21517?style=for-the-badge) ![Meta Business Suite](https://img.shields.io/badge/Meta_Business_Suite-A21517?style=for-the-badge)
+
+**Professional skills**<br />
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-A21517?style=for-the-badge) ![Debugging](https://img.shields.io/badge/Debugging-A21517?style=for-the-badge) ![Leadership](https://img.shields.io/badge/Leadership-A21517?style=for-the-badge) ![Team Collaboration](https://img.shields.io/badge/Team_Collaboration-A21517?style=for-the-badge)
+
 
 <p align="center"><b>Working on something cool? I'd love to hear about it.</b></p>
 

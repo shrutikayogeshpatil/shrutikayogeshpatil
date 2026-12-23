@@ -3,10 +3,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1500&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Building+intelligent+applications;Developing+data-driven+solutions;Exploring+LLMs%2C+RAG+and+Agentic+AI" alt="Building intelligent applications and data-driven solutions" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shrutikayogeshpatil"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:shrutikayogeshpatil@gmail.com"><img src="https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge" alt="Email" /></a>
-</p>
 
 ## 🧬 About Me
 

@@ -74,6 +74,29 @@ AI & Data Engineer focused on building intelligent applications, developing data
 **AI and Machine Learning**<br />
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6D28D9?style=for-the-badge) ![Generative AI](https://img.shields.io/badge/Generative_AI-6D28D9?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge) ![NLP](https://img.shields.io/badge/NLP-6D28D9?style=for-the-badge) ![Semantic Retrieval](https://img.shields.io/badge/Semantic_Retrieval-6D28D9?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6D28D9?style=for-the-badge) ![OPEA](https://img.shields.io/badge/OPEA-6D28D9?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-6D28D9?style=for-the-badge)
 
+<table align="center">
+  <tr>
+    <td align="center"><img height="42" src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" /><br /><sub><sup>Python</sup></sub></td>
+    <td align="center"><img height="42" src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" /><br /><sub><sup>MySQL</sup></sub></td>
+    <td align="center"><img height="42" src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn" /><br /><sub><sup>Scikit-learn</sup></sub></td>
+    <td align="center"><img height="42" src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" /><br /><sub><sup>FastAPI</sup></sub></td>
+    <td align="center"><img height="42" src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /><br /><sub><sup>Git</sup></sub></td>
+    <td align="center"><img height="42" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /><br /><sub><sup>GitHub</sup></sub></td>
+    <td align="center"><img height="42" src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /><br /><sub><sup>VS Code</sup></sub></td>
+    <td align="center"><img height="42" src="https://cdn.simpleicons.org/pandas/white" alt="Pandas" /><br /><sub><sup>Pandas</sup></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" /><br /><sub><sup>NumPy</sup></sub></td>
+    <td align="center"><img height="42" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" /><br /><sub><sup>Matplotlib</sup></sub></td>
+    <td align="center"><img height="42" src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" /><br /><sub><sup>Power BI</sup></sub></td>
+    <td align="center"><img height="42" src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" alt="Excel" /><br /><sub><sup>Excel</sup></sub></td>
+    <td align="center"><img height="42" src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" /><br /><sub><sup>Jupyter</sup></sub></td>
+    <td align="center"><img height="42" src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" /><br /><sub><sup>Streamlit</sup></sub></td>
+    <td align="center"><img height="42" src="https://cdn.simpleicons.org/langchain/white" alt="LangChain" /><br /><sub><sup>LangChain</sup></sub></td>
+    <td align="center"><img height="42" src="https://cdn.simpleicons.org/meta" alt="Meta Business Suite" /><br /><sub><sup>Meta Suite</sup></sub></td>
+  </tr>
+</table>
+
 ## 📊 GitHub Stats
 
 <p align="center">

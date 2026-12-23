@@ -48,20 +48,31 @@ AI & Data Engineer focused on building intelligent applications, developing data
 
 ## 🛰️ Tech Stack
 
-**Languages and databases**<br />
-![Python](https://img.shields.io/badge/Python-0F766E?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-0F766E?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-0F766E?style=for-the-badge)
+**Languages, databases and frameworks**
 
-**Data**<br />
-![Pandas](https://img.shields.io/badge/Pandas-0E7490?style=for-the-badge) ![NumPy](https://img.shields.io/badge/NumPy-0E7490?style=for-the-badge) ![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-0E7490?style=for-the-badge) ![Data Preprocessing](https://img.shields.io/badge/Data_Preprocessing-0E7490?style=for-the-badge) ![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-0E7490?style=for-the-badge)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,mysql,sklearn,fastapi,git,github,vscode&theme=dark" alt="Python, MySQL, Scikit-learn, FastAPI, Git, GitHub, VS Code" />
+</p>
 
-**Analytics and BI**<br />
-![Power BI](https://img.shields.io/badge/Power_BI-1D4ED8?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-1D4ED8?style=for-the-badge) ![Matplotlib](https://img.shields.io/badge/Matplotlib-1D4ED8?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-1D4ED8?style=for-the-badge) ![Statistics](https://img.shields.io/badge/Statistical_Analysis-1D4ED8?style=for-the-badge) ![Trend Analysis](https://img.shields.io/badge/Trend_Analysis-1D4ED8?style=for-the-badge) ![KPI Reporting](https://img.shields.io/badge/KPI_Reporting-1D4ED8?style=for-the-badge) ![Dashboards](https://img.shields.io/badge/Dashboard_Development-1D4ED8?style=for-the-badge)
+**Data, analytics and apps**
+
+<p>
+  <img height="48" src="https://cdn.simpleicons.org/pandas/white" alt="Pandas" title="Pandas" />&nbsp;&nbsp;
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" />&nbsp;&nbsp;
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" title="Matplotlib" />&nbsp;&nbsp;
+  <img height="48" src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" title="Power BI" />&nbsp;&nbsp;
+  <img height="48" src="https://img.icons8.com/color/48/microsoft-excel-2019--v1.png" alt="Excel" title="Excel" />&nbsp;&nbsp;
+  <img height="48" src="https://cdn.simpleicons.org/jupyter" alt="Jupyter" title="Jupyter" />&nbsp;&nbsp;
+  <img height="48" src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" title="Streamlit" />&nbsp;&nbsp;
+  <img height="48" src="https://cdn.simpleicons.org/langchain/white" alt="LangChain" title="LangChain" />&nbsp;&nbsp;
+  <img height="48" src="https://cdn.simpleicons.org/meta" alt="Meta Business Suite" title="Meta Business Suite" />
+</p>
+
+**Data and analytics concepts**<br />
+![Seaborn](https://img.shields.io/badge/Seaborn-0E7490?style=for-the-badge) ![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-0E7490?style=for-the-badge) ![Data Preprocessing](https://img.shields.io/badge/Data_Preprocessing-0E7490?style=for-the-badge) ![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-0E7490?style=for-the-badge) ![Statistics](https://img.shields.io/badge/Statistical_Analysis-1D4ED8?style=for-the-badge) ![Trend Analysis](https://img.shields.io/badge/Trend_Analysis-1D4ED8?style=for-the-badge) ![KPI Reporting](https://img.shields.io/badge/KPI_Reporting-1D4ED8?style=for-the-badge) ![Dashboards](https://img.shields.io/badge/Dashboard_Development-1D4ED8?style=for-the-badge)
 
 **AI and Machine Learning**<br />
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-6D28D9?style=for-the-badge) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-6D28D9?style=for-the-badge) ![Generative AI](https://img.shields.io/badge/Generative_AI-6D28D9?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge) ![NLP](https://img.shields.io/badge/NLP-6D28D9?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-6D28D9?style=for-the-badge) ![Semantic Retrieval](https://img.shields.io/badge/Semantic_Retrieval-6D28D9?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6D28D9?style=for-the-badge) ![OPEA](https://img.shields.io/badge/OPEA-6D28D9?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-6D28D9?style=for-the-badge)
-
-**Apps and tools**<br />
-![FastAPI](https://img.shields.io/badge/FastAPI-86198F?style=for-the-badge) ![Streamlit](https://img.shields.io/badge/Streamlit-86198F?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-86198F?style=for-the-badge) ![VS Code](https://img.shields.io/badge/VS_Code-86198F?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-86198F?style=for-the-badge) ![GitHub](https://img.shields.io/badge/GitHub-86198F?style=for-the-badge) ![Meta Business Suite](https://img.shields.io/badge/Meta_Business_Suite-86198F?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-6D28D9?style=for-the-badge) ![Generative AI](https://img.shields.io/badge/Generative_AI-6D28D9?style=for-the-badge) ![LLMs](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge) ![NLP](https://img.shields.io/badge/NLP-6D28D9?style=for-the-badge) ![Semantic Retrieval](https://img.shields.io/badge/Semantic_Retrieval-6D28D9?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6D28D9?style=for-the-badge) ![OPEA](https://img.shields.io/badge/OPEA-6D28D9?style=for-the-badge) ![Agentic AI](https://img.shields.io/badge/Agentic_AI-6D28D9?style=for-the-badge)
 
 ## 📊 GitHub Stats
 

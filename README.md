@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0C4A6E,75:0EA5E9,100:BAE6FD&height=270&section=header&text=%E2%9C%A6%20Shrutika%20Patil%20%E2%9C%A6&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=AI%20%2B%20Data%20Engineer&descSize=30&descAlignY=58&animation=twinkling" alt="Shrutika Patil, AI + Data Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0C4A6E,75:0EA5E9,100:BAE6FD&height=270&section=header&text=Shrutika%20Patil&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=AI%20%2B%20Data%20Engineer&descSize=30&descAlignY=58&animation=twinkling" alt="Shrutika Patil, AI + Data Engineer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=%E2%9C%A6+%C2%B7+%E2%9C%A7+%C2%B7+%E2%98%85+%C2%B7+%E2%9C%A7+%C2%B7+%E2%9C%A6;%E2%9C%A8+Building+intelligent+applications;%F0%9F%9A%80+Developing+data-driven+solutions;%F0%9F%8C%8C+Exploring+LLMs%2C+RAG+and+Agentic+AI" alt="Building intelligent applications and data-driven solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=%E2%9C%A8+Building+intelligent+applications;%F0%9F%9A%80+Developing+data-driven+solutions;%F0%9F%8C%8C+Exploring+LLMs%2C+RAG+and+Agentic+AI" alt="Building intelligent applications and data-driven solutions" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="mailto:shrutikayogeshpatil@gmail.com"><img src="https://img.shields.io/badge/Gmail-0369A1?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-<h2 align="center">✦ About Me ✦</h2>
+<h2 align="center">About Me</h2>
 
 <img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" alt="Coding animation" />
 
@@ -22,14 +22,14 @@ AI & Data Engineer focused on building intelligent applications, developing data
 
 <br clear="right" />
 
-<h2 align="center">✦ I Write on LinkedIn ✦</h2>
+<h2 align="center">I Write on LinkedIn</h2>
 
 <p align="center">
   I share articles on LinkedIn. Come and read them, and let’s exchange ideas!<br /><br />
   <a href="https://www.linkedin.com/in/shrutikayogeshpatil"><img src="https://img.shields.io/badge/Read_my_articles-0EA5E9?style=for-the-badge" alt="Read my articles on LinkedIn" /></a>
 </p>
 
-<h2 align="center">✦ Experience & Leadership ✦</h2>
+<h2 align="center">Experience & Leadership</h2>
 
 <table align="center">
 <tr><td width="36%"><b>💡 BI & Data Analysis Intern</b><br /><sub>Triverse Solutions · Jul to Oct 2026</sub></td><td>Cleaned social media campaign data with Pandas and built Power BI visuals to compare performance.</td></tr>
@@ -38,7 +38,7 @@ AI & Data Engineer focused on building intelligent applications, developing data
 <tr><td><b>🔬 R&D Head</b><br /><sub>IEEE SMC Society, NMIET</sub></td><td>Drive research and innovation in AI, data science and intelligent systems.</td></tr>
 </table>
 
-<h2 align="center">✦ Tech Stack ✦</h2>
+<h2 align="center">Tech Stack</h2>
 
 <h3 align="center">Languages & Tools</h3>
 
@@ -77,10 +77,19 @@ AI & Data Engineer focused on building intelligent applications, developing data
 <img src="https://img.shields.io/badge/SQL-0369A1?style=flat-square" alt="SQL" /> <img src="https://img.shields.io/badge/Seaborn-0369A1?style=flat-square" alt="Seaborn" /> <img src="https://img.shields.io/badge/Data_Cleaning-0369A1?style=flat-square" alt="Data Cleaning" /> <img src="https://img.shields.io/badge/Data_Preprocessing-0369A1?style=flat-square" alt="Data Preprocessing" /> <img src="https://img.shields.io/badge/EDA-0369A1?style=flat-square" alt="EDA" /> <img src="https://img.shields.io/badge/Statistical_Analysis-0369A1?style=flat-square" alt="Statistical Analysis" /> <img src="https://img.shields.io/badge/Trend_Analysis-0369A1?style=flat-square" alt="Trend Analysis" /> <img src="https://img.shields.io/badge/KPI_Reporting-0369A1?style=flat-square" alt="KPI Reporting" /> <img src="https://img.shields.io/badge/Dashboard_Development-0369A1?style=flat-square" alt="Dashboard Development" />
 </p>
 
-<h2 align="center">✦ GitHub Stats ✦</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center"><img width="600" src="https://github-stats-extended.vercel.app/api?username=shrutikayogeshpatil&show_icons=true&card_width=600&hide_border=true&bg_color=081A33&title_color=38BDF8&icon_color=7DD3FC&text_color=E0F2FE" alt="GitHub statistics" /></p>
 <p align="center"><img width="600" src="https://streak-stats.demolab.com?user=shrutikayogeshpatil&card_width=600&hide_border=true&background=081A33&ring=38BDF8&fire=7DD3FC&currStreakLabel=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E0F2FE&dates=BAE6FD" alt="Contribution streak" /></p>
 <p align="center"><img width="600" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shrutikayogeshpatil&layout=compact&card_width=600&hide_border=true&bg_color=081A33&title_color=38BDF8&text_color=E0F2FE" alt="Most used languages" /></p>
+
+<h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shrutikayogeshpatil"><img width="52" height="52" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:shrutikayogeshpatil@gmail.com"><img width="52" height="52" src="https://skillicons.dev/icons?i=gmail&theme=light" alt="Email" /></a>
+</p>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BAE6FD,25:0EA5E9,60:0C4A6E,100:020617&height=140&section=footer&text=Your%20next%20data%20problem%3F%20I%E2%80%99d%20love%20to%20solve%20it&fontSize=26&fontColor=FFFFFF&fontAlignY=70&animation=twinkling" alt="Your next data problem? I’d love to solve it" />

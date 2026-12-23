@@ -99,7 +99,7 @@ AI & Data Engineer focused on building intelligent applications, developing data
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<p align="left">
   <img height="175" src="https://github-stats-extended.vercel.app/api?username=shrutikayogeshpatil&show_icons=true&hide_border=true&bg_color=0B1026&title_color=34D399&icon_color=A78BFA&text_color=E0F2FE" alt="GitHub statistics" />
   <img height="175" src="https://streak-stats.demolab.com?user=shrutikayogeshpatil&hide_border=true&background=0B1026&ring=34D399&fire=A78BFA&currStreakLabel=34D399&currStreakNum=FFFFFF&sideNums=22D3EE&sideLabels=E0F2FE&dates=A78BFA" alt="GitHub contribution streak" />
 </p>

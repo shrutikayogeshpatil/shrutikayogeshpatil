@@ -13,19 +13,13 @@
   <img src="https://img.shields.io/badge/2-leadership_roles-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="2 leadership roles" />
   <img src="https://img.shields.io/badge/2028-graduating-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Graduating in 2028" />
 </p>
+## 🧬 about me
 
-## 🧬 about
+I’m **Shrutika Patil**, a pre-final year Artificial Intelligence and Data Science student at PCET’s NMIET, Pune, with an Honours specialization in Agentic AI.
 
-```python
-me = {
-    "does":     "works with data and AI to solve real-world problems",
-    "based":    "Pune, India",
-    "was":      "BI & Data Analysis Intern @ Triverse Solutions",
-    "degree":   "B.E. AI & Data Science, PCET's NMIET (SPPU), 2028",
-    "honours":  "Agentic AI",
-    "learning": "data science and Python",
-}
-```
+I enjoy understanding problems, working with data and turning ideas into practical solutions. My experience includes a Business Intelligence and Data Analysis internship at Triverse Solutions and training in Generative AI, RAG and NLP through Intel Unnati.
+
+I’m looking for internship opportunities where I can apply my skills to real-world problems and keep learning.
 
 <details>
 <summary><b>🌱 how I got here. click for the short version</b></summary>
